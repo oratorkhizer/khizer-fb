@@ -1,26 +1,26 @@
-# Marketing loop — findings (2026-10-27)
+# Marketing loop — findings (2026-11-27)
 
 ## Facebook — post performance
-• analysed 31 published post(s) in the last 30 days.
-• total link clicks (funnel signal): 89
+• analysed 35 published post(s) in the last 30 days.
+• total link clicks (funnel signal): 18
 
 **Top posts by authority:**
-- +2.31  “With members of DARE — Dr Khabeer, Dr Ateeq Ur Rahman, Dr Mujtaba Ali,…”  (react 14, comm 1, share 1, clicks 45)
-- +1.93  “On stage with Dr Amreen at our World Diabetes & Children’s Day expo. 💛…”  (react 9, comm 1, share 1, clicks 7)
-- +1.40  “Speaking at a medical-education session on the newer medicines transfo…”  (react 8, comm 2, share 0, clicks 6)
-- +1.25  “With Dr Aslam Baba — Chief Gastro Surgeon (Renova Century Hospital) an…”  (react 6, comm 2, share 0, clicks 7)
-- +1.10  “Speaking at DTECH 2026, Mumbai. 🎙️ On a stage or across a desk from yo…”  (react 4, comm 2, share 0, clicks 1)
+- +1.34  “BMI normal hai, phir bhi pet bada? Ye abdominal obesity ho sakti hai.…”  (react 3, comm 2, share 0, clicks 5)
+- +1.05  “The best sessions are never lectures. They are honest conversations ab…”  (react 5, comm 1, share 0, clicks 2)
+- +0.88  “Husband ke kharrate sirf aapki neend nahi, unki sehat ka signal bhi ho…”  (react 4, comm 1, share 0, clicks 1)
+- +0.41  “Dr Mahesh Marda felicitated me at the DREAM Conference, and I am grate…”  (react 5, comm 0, share 0, clicks 3)
+- +0.37  “Is your khandaan telling your loved one "no biryani" at every dawat? 😊…”  (react 1, comm 1, share 0, clicks 0)
 
 **Weakest:**
-- -0.39  “That small cut on his foot that just won't heal? Please take it seriou…”
-- -0.39  “If your loved one's breath smells oddly sweet or fruity — please don't…”
-- -0.39  “Your stomach needs about 10 minutes to tell your brain it's full — mos…”
+- -0.43  “Sugar ke mareezon mein fatty liver bahut aam hai, aur aksar koi taklee…”
+- -0.43  “Kal World Diabetes Day hai, aur Caspian Healthcare mein FibroScan live…”
+- -0.43  “One promise can save a foot, an eye, a kidney.…”
 
 ## eka.care — real bookings (attribution)
 • window: last 30 days | scope: doctor 174503924514434
-• total appointments: **1200**
-• by channel: {'Online-Appointment': 909, 'Walkin': 181, 'staff': 110}
-• by status: {'PNR': 297, 'CMNP': 668, 'BK': 33, 'RES': 17, 'CK': 175, 'NS': 9, 'CNS': 1}
+• total appointments: **1263**
+• by channel: {'Online-Appointment': 906, 'staff': 173, 'Walkin': 184}
+• by status: {'PNR': 250, 'RES': 99, 'CMNP': 634, 'CK': 245, 'BK': 28, 'NS': 5, 'CN': 1, 'CNS': 1}
 
 ---
 _Read-only. No patient data, no secrets printed._
